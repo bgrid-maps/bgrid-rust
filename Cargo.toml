@@ -1,0 +1,17 @@
+[package]
+name = "bgrid"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "BGrid coordinate system utilities (Rust)"
+homepage = "https://bgrid.org"
+
+[lib]
+name = "bgrid"
+path = "src/lib.rs"
+
+[dependencies]
+serde_json = "1"
+
+[dev-dependencies]
+pretty_assertions = "1"
